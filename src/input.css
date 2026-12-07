@@ -1,0 +1,453 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── CSS Variables ── */
+:root {
+  --paper: #f1f8fe;
+  --paper-2: #ffffff;
+  --ink: hsl(0 0% 8%);
+  --highlight: #2eb5fa;
+  --highlight-hover: #18a5f2;
+  --highlight-light: #e0f4fe;
+  --highlight-tint: #f0f9ff;
+  --ink-70: hsl(0 0% 8% / 0.7);
+  --ink-45: hsl(0 0% 8% / 0.45);
+  --ink-12: hsl(0 0% 8% / 0.12);
+  --tint-dots: rgba(14, 165, 233, 0.25);
+}
+
+/* ── Global ── */
+* { box-sizing: border-box; }
+
+::selection {
+  background: var(--highlight);
+  color: var(--ink);
+}
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--paper); }
+::-webkit-scrollbar-thumb {
+  background: var(--ink-45);
+  border: 2px solid var(--paper);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+body {
+  font-family: 'Patrick Hand', cursive;
+  color: var(--ink-70);
+  background-color: var(--paper);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Permanent Marker', cursive;
+  color: var(--ink);
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 2.5px solid var(--highlight);
+  outline-offset: 2px;
+}
+
+/* ── Alternating Background Styles ── */
+.bg-pattern-tint {
+  background-color: #f1f8fe;
+  background-image: radial-gradient(circle, var(--tint-dots) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+.bg-pure-white {
+  background-color: #ffffff;
+  background-image: none;
+}
+
+/* ── Sketch Card ── */
+.sketch-card {
+  border: 2.5px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  box-shadow: 4px 4px 0 var(--ink);
+  background: var(--paper-2);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.3s ease;
+}
+
+.sketch-card:hover {
+  transform: rotate(0deg) translate(-2px, -2px) !important;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+/* ── Polaroid ── */
+.polaroid {
+  background: white;
+  padding: 10px 10px 48px 10px;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.3s ease;
+}
+
+.polaroid:hover {
+  transform: rotate(0deg) translate(-2px, -2px) !important;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.polaroid .tape {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 64px;
+  height: 22px;
+  background: rgba(46, 181, 250, 0.45);
+  border: 1px solid rgba(14, 165, 233, 0.4);
+  z-index: 2;
+}
+
+.polaroid .caption {
+  position: absolute;
+  bottom: 10px;
+  left: 14px;
+  right: 14px;
+  font-family: 'Patrick Hand', cursive;
+  font-size: 0.95rem;
+  color: var(--ink-70);
+  text-align: center;
+}
+
+/* ── Buttons ── */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--highlight);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: 'Permanent Marker', cursive;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.btn-primary:hover {
+  background: var(--highlight-hover);
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.btn-primary:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--ink);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--paper-2);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: 'Permanent Marker', cursive;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+}
+
+.btn-secondary:hover {
+  transform: translate(1px, 1px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.btn-secondary:active {
+  transform: translate(3px, 3px);
+  box-shadow: 0 0 0 var(--ink);
+}
+
+/* ── Tech Tag (for projects) ── */
+.tech-tag {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--ink-70);
+  background: white;
+  white-space: nowrap;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.tech-tag:hover {
+  animation: wobble 0.4s ease;
+  background-color: var(--highlight-light);
+}
+
+/* ── Tech Stack Icon Badge (Logo-only) ── */
+.tech-icon-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: #ffffff;
+  border: 2px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  box-shadow: 3px 3px 0 var(--ink);
+  padding: 10px;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.25s ease,
+              background-color 0.2s ease;
+  position: relative;
+  cursor: pointer;
+}
+
+.tech-icon-badge:hover {
+  transform: translateY(-3px) rotate(2deg) scale(1.08);
+  box-shadow: 4px 4px 0 var(--ink);
+  background-color: var(--highlight-light);
+}
+
+.tech-icon-badge svg,
+.tech-icon-badge img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+@keyframes wobble {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(2deg); }
+  75% { transform: rotate(-2deg); }
+}
+
+/* ── Blue Highlight Swipe ── */
+.highlight-word {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.highlight-word::after {
+  content: '';
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  bottom: 0;
+  height: 42%;
+  background: var(--highlight);
+  opacity: 0.85;
+  z-index: -1;
+  transform: scaleX(0) rotate(-1deg);
+  transform-origin: left center;
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.highlight-word.revealed::after {
+  transform: scaleX(1) rotate(-1deg);
+}
+
+/* ── Section Separator ── */
+.section-border {
+  border-top: 1.5px dashed var(--ink-45);
+}
+
+/* ── Sticky Note ── */
+.sticky-note {
+  background: var(--highlight-light);
+  padding: 1.25rem 1.5rem;
+  border: 2px solid #0284c7;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: 'Patrick Hand', cursive;
+  font-size: 1.15rem;
+  color: var(--ink);
+  transform: rotate(1.5deg);
+  line-height: 1.4;
+}
+
+/* ── Scribble Arrow (CSS) ── */
+.scribble-arrow {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+}
+
+.scribble-arrow svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ── Animations ── */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero-word.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-sub {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.hero-sub.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-buttons {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.hero-buttons.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.polaroid-drop {
+  opacity: 0;
+  transform: rotate(6deg) translateY(40px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.polaroid-drop.visible {
+  opacity: 1;
+  transform: rotate(3deg) translateY(0);
+}
+
+/* ── Stagger Utility ── */
+.stagger-1 { transition-delay: 100ms; }
+.stagger-2 { transition-delay: 200ms; }
+.stagger-3 { transition-delay: 300ms; }
+.stagger-4 { transition-delay: 400ms; }
+.stagger-5 { transition-delay: 500ms; }
+
+/* ── Nav Mobile (FIXED: closed state hides completely) ── */
+.nav-menu {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.25s ease;
+}
+
+.nav-menu.closed {
+  display: none !important;
+}
+
+#navbar.scrolled {
+  background-color: rgba(241, 248, 254, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.05);
+}
+
+/* ── Section Number ── */
+.section-number {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--ink-45);
+  letter-spacing: 0.05em;
+}
+
+/* ── Reduced Motion ── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .fade-up, .hero-word, .hero-sub, .hero-buttons, .polaroid-drop {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .highlight-word::after {
+    transform: scaleX(1) rotate(-1deg) !important;
+  }
+}
+
+/* ── Scribble Star (CTA decoration) ── */
+.scribble-star {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+}
+
+.scribble-star svg {
+  width: 100%;
+  height: 100%;
+  fill: var(--highlight);
+  stroke: var(--ink);
+  stroke-width: 1.5;
+}
+
+/* ── Social Icon ── */
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--ink);
+  border-radius: 255px 15px 225px 15px / 15px 225px 15px 255px;
+  color: var(--ink);
+  background: white;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.social-icon:hover {
+  background: var(--highlight);
+  transform: rotate(-3deg);
+}
+
+/* ── Wavy Line ── */
+.wavy-line svg {
+  width: 100%;
+  height: 20px;
+}
+
+/* ── Body text measure ── */
+.prose-measure {
+  max-width: 65ch;
+}

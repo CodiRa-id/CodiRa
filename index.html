@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodiRa — Studio Web Solo | Website Rapi, Tanpa Ribet</title>
+  <meta name="description" content="CodiRa adalah studio web development satu orang. Aku bantu bisnis dan UMKM punya website, landing page, atau web app yang siap dipakai. Komunikasi langsung, harga transparan.">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" type="image/png" href="favicon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Patrick+Hand&family=Permanent+Marker&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <!-- Compiled Tailwind CSS (via npm) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="text-ink antialiased">
+  <!-- ================================================================== -->
+  <!-- 01 NAVBAR                                                          -->
+  <!-- ================================================================== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 px-4 py-3 md:px-8" aria-label="Navigasi utama">
+    <div class="sketch-card mx-auto max-w-6xl flex items-center justify-between px-4 py-2.5 md:px-6 md:py-3" style="transform: rotate(0deg);">
+      <!-- Logo CodiRa -->
+      <a href="#beranda" class="flex items-center gap-2.5 text-ink no-underline group" aria-label="CodiRa — Beranda">
+        <span class="text-2xl font-black tracking-tight font-brand">
+          <span class="text-ink">Codi</span><span class="text-highlight">Ra.</span>
+        </span>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden md:flex items-center gap-6 font-hand text-lg">
+        <a href="#beranda" class="text-ink hover:text-highlight transition-colors" style="text-decoration: none;">Beranda</a>
+        <a href="#tentang" class="text-ink hover:text-highlight transition-colors" style="text-decoration: none;">Tentang</a>
+        <a href="#proyek" class="text-ink hover:text-highlight transition-colors" style="text-decoration: none;">Proyek</a>
+        <a href="#sertifikat" class="text-ink hover:text-highlight transition-colors" style="text-decoration: none;">Sertifikat</a>
+        <a href="#tools" class="text-ink hover:text-highlight transition-colors" style="text-decoration: none;">Tools</a>
+        <a href="https://lynk.id/codira" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors" style="text-decoration: none;">Shop ↗</a>
+        <a href="#kontak" class="text-ink hover:text-highlight transition-colors" style="text-decoration: none;">Kontak</a>
+      </div>
+
+      <!-- Desktop CTA -->
+      <a href="#kontak" class="hidden md:inline-flex btn-primary text-xs">Konsultasi Gratis</a>
+
+      <!-- Hamburger -->
+      <button id="hamburger" class="md:hidden flex flex-col gap-1.5 p-2 bg-transparent border-none cursor-pointer" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="block w-6 h-0.5 bg-ink rounded transition-transform origin-center" id="bar1"></span>
+        <span class="block w-6 h-0.5 bg-ink rounded transition-opacity" id="bar2"></span>
+        <span class="block w-6 h-0.5 bg-ink rounded transition-transform origin-center" id="bar3"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu (fixed: hidden when closed to prevent white box bug) -->
+    <div id="mobile-menu" class="nav-menu closed md:hidden sketch-card mx-auto max-w-6xl mt-2 px-4 py-4" style="transform-origin: top center;" role="navigation" aria-label="Menu mobile">
+      <div class="flex flex-col gap-3 font-hand text-xl">
+        <a href="#beranda" class="text-ink hover:text-highlight transition-colors mobile-link" style="text-decoration: none;">Beranda</a>
+        <a href="#tentang" class="text-ink hover:text-highlight transition-colors mobile-link" style="text-decoration: none;">Tentang</a>
+        <a href="#proyek" class="text-ink hover:text-highlight transition-colors mobile-link" style="text-decoration: none;">Proyek</a>
+        <a href="#sertifikat" class="text-ink hover:text-highlight transition-colors mobile-link" style="text-decoration: none;">Sertifikat</a>
+        <a href="#tools" class="text-ink hover:text-highlight transition-colors mobile-link" style="text-decoration: none;">Tools</a>
+        <a href="https://lynk.id/codira" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors mobile-link" style="text-decoration: none;">Shop ↗</a>
+        <a href="#kontak" class="text-ink hover:text-highlight transition-colors mobile-link" style="text-decoration: none;">Kontak</a>
+        <a href="#kontak" class="btn-primary text-center text-xs mt-2 justify-center mobile-link">Konsultasi Gratis</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ================================================================== -->
+  <!-- 02 HERO (Background: Tinted Dots)                                  -->
+  <!-- ================================================================== -->
+  <section id="beranda" class="min-h-screen flex items-center pt-28 pb-16 px-4 md:px-8 bg-pattern-tint">
+    <div class="mx-auto max-w-6xl w-full grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+
+      <!-- Left Column -->
+      <div class="order-2 md:order-1">
+        <div class="inline-block mb-4">
+          <span class="tech-tag">Studio Web Solo</span>
+        </div>
+
+        <h1 class="font-marker text-4xl sm:text-5xl md:text-6xl leading-tight mb-6" id="hero-headline">
+          <span class="hero-word">Website</span>
+          <span class="hero-word highlight-word">Rapi,</span><br>
+          <span class="hero-word">Tanpa</span>
+          <span class="hero-word">Ribet.</span>
+        </h1>
+
+        <p class="hero-sub font-hand text-xl md:text-2xl leading-relaxed prose-measure mb-8" style="color: var(--ink-70);">
+          Aku bantu bisnis dan UMKM punya website, landing page, atau aplikasi web yang siap dipakai.
+        </p>
+
+        <div class="hero-buttons flex flex-wrap gap-4">
+          <a href="#proyek" class="btn-primary">Lihat Proyek</a>
+          <a href="#kontak" class="btn-secondary">Hubungi Aku</a>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div class="order-1 md:order-2 flex justify-center md:justify-end relative">
+        <div class="polaroid polaroid-drop" style="transform: rotate(3deg); max-width: 320px;">
+          <div class="tape"></div>
+          <img
+            src="CodiRa.png"
+            alt="Portrait developer CodiRa"
+            class="w-full aspect-[4/5] object-cover"
+            loading="eager"
+          >
+          <span class="caption">Coding &amp; kopi ☕</span>
+        </div>
+        <!-- Scribble arrow -->
+        <div class="scribble-arrow hidden md:block" style="bottom: -10px; right: -20px; transform: rotate(15deg);">
+          <svg viewBox="0 0 60 60" aria-hidden="true">
+            <path d="M5 50 C15 35, 25 20, 50 10" fill="none"/>
+            <path d="M45 5 L50 10 L42 14" fill="none"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================== -->
+  <!-- 03 ABOUT (Background: Pure White)                                  -->
+  <!-- ================================================================== -->
+  <section id="tentang" class="section-border py-20 px-4 md:px-8 bg-pure-white">
+    <div class="mx-auto max-w-6xl">
+      <h2 class="font-marker text-3xl sm:text-4xl md:text-5xl uppercase mt-2 mb-12 fade-up">
+        Tentang <span class="highlight-word">CodiRa</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+        <!-- Left: Polaroid -->
+        <div class="flex justify-center fade-up stagger-1">
+          <div class="polaroid" style="transform: rotate(-2deg); max-width: 300px;">
+            <div class="tape"></div>
+            <img
+              src="https://picsum.photos/380/480?grayscale"
+              alt="Developer CodiRa sedang bekerja"
+              class="w-full aspect-[4/5] object-cover"
+              style="filter: grayscale(100%);"
+              loading="lazy"
+            >
+            <span class="caption">Dari ide sampai deploy 🚀</span>
+          </div>
+        </div>
+
+        <!-- Right: Bio + Services -->
+        <div class="fade-up stagger-2">
+          <p class="font-hand text-xl leading-relaxed prose-measure mb-8" style="color: var(--ink-70);">
+            Hai! Aku developer di balik CodiRa. Satu orang, dari riset sampai deploy.
+            Aku percaya website yang bagus nggak harus mahal atau ribet. Kamu ngobrol langsung sama yang bikin — nggak ada perantara, nggak ada miskomunikasi.
+          </p>
+
+          <!-- Services Cards -->
+          <h3 class="font-marker text-xl uppercase mb-4" style="color: var(--ink);">Yang Aku Kerjakan</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+            <div class="sketch-card p-4 text-center" style="transform: rotate(-1.5deg);">
+              <div class="text-3xl mb-2">🎯</div>
+              <p class="font-hand text-base font-medium" style="color: var(--ink);">Landing Page</p>
+            </div>
+            <div class="sketch-card p-4 text-center" style="transform: rotate(1deg);">
+              <div class="text-3xl mb-2">🏢</div>
+              <p class="font-hand text-base font-medium" style="color: var(--ink);">Website Bisnis / Company Profile</p>
+            </div>
+            <div class="sketch-card p-4 text-center" style="transform: rotate(-0.5deg);">
+              <div class="text-3xl mb-2">⚙️</div>
+              <p class="font-hand text-base font-medium" style="color: var(--ink);">Web App &amp; Dashboard</p>
+            </div>
+          </div>
+
+          <!-- Sticky Note (Soft Blue) -->
+          <div class="sticky-note mb-8">
+            <p class="m-0">✏️ Kerja langsung sama developer-nya, bukan lewat perantara.</p>
+          </div>
+
+          <!-- YouTube Card -->
+          <div class="sketch-card p-4 flex items-center gap-3" style="transform: rotate(0.5deg);">
+            <div class="text-2xl">🎬</div>
+            <div>
+              <p class="font-hand text-base mb-0" style="color: var(--ink);">Channel YouTube CodiRa</p>
+              <p class="font-hand text-sm mb-0" style="color: var(--ink-45);">AI, coding, dan tech — ikuti perjalanannya.</p>
+            </div>
+            <a href="https://www.youtube.com/@CodiRa-z9h" class="ml-auto tech-tag hover:bg-highlight hover:text-white transition-colors" aria-label="Kunjungi YouTube CodiRa">YouTube ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================== -->
+  <!-- 04 PROJECTS (Background: Tinted Dots)                              -->
+  <!-- ================================================================== -->
+  <section id="proyek" class="section-border py-20 px-4 md:px-8 bg-pattern-tint">
+    <div class="mx-auto max-w-6xl">
+      <h2 class="font-marker text-3xl sm:text-4xl md:text-5xl uppercase mt-2 mb-4 fade-up">
+        <span class="highlight-word">Proyek</span> Pilihan
+      </h2>
+      <p class="font-hand text-lg mb-12 fade-up stagger-1" style="color: var(--ink-45);">Beberapa karya yang sudah aku kerjakan.</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Project 1: KOTOR - Kopi Kantor -->
+        <div class="fade-up stagger-1 flex flex-col h-full">
+          <div class="polaroid" style="transform: rotate(-2deg);">
+            <div class="tape"></div>
+            <img
+              src="../assets/img/1.png"
+              alt="Screenshot proyek KOTOR - Kopi Kantor"
+              class="w-full aspect-[3/2] object-cover"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base">KOTOR - Kopi Kantor</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="font-hand text-base mb-2" style="color: var(--ink-70);">This website is a portfolio project built to showcase my ability to create professional and structured websites for UMKM and personal branding. The focus of this project is clarity, responsiveness, and performance. The layout is designed to present information clearly, highlight key sections, and maintain a clean, modern appearance across all devices. This website was developed using HTML, CSS, Tailwind, and JavaScript, with an emphasis on clean structure, efficient styling, and user-friendly navigation. The goal is not just visual appeal, but a website that works effectively as a digital representation of a business or personal brand.</p>
+              <span class="text-xs font-code block mb-2 text-ink-45">peran: solo developer</span>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Vercel</span>
+              </div>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-2">
+              <a href="https://kotor-ruby.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Fressmoo - drink health milk -->
+        <div class="fade-up stagger-2 flex flex-col h-full">
+          <div class="polaroid" style="transform: rotate(1.5deg);">
+            <div class="tape"></div>
+            <img
+              src="../assets/img/2.png"
+              alt="Screenshot proyek Fressmoo - drink health milk"
+              class="w-full aspect-[3/2] object-cover"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base">Fressmoo - drink health milk</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="font-hand text-base mb-2" style="color: var(--ink-70);">The focus of this website is clarity, visual hierarchy, and responsive layout. The design highlights product presentation, clear calls-to-action, and a clean, modern interface that feels fresh and engaging across all devices.</p>
+              <span class="text-xs font-code block mb-2 text-ink-45">peran: solo developer</span>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Vercel</span>
+              </div>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-2">
+              <a href="https://fressmoo.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Landing Page - PareCrispy -->
+        <div class="fade-up stagger-3 flex flex-col h-full">
+          <div class="polaroid" style="transform: rotate(-1deg);">
+            <div class="tape"></div>
+            <img
+              src="../assets/img/3.png"
+              alt="Screenshot proyek Landing Page - PareCrispy"
+              class="w-full aspect-[3/2] object-cover"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base">Landing Page - PareCrispy</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="font-hand text-base mb-2" style="color: var(--ink-70);">Website landing page sederhana yang di buat dengan html dan taiwind css, mengutamakan tampilan mobile dan sudah terintegrasikan media sosial.</p>
+              <span class="text-xs font-code block mb-2 text-ink-45">peran: solo developer</span>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="tech-tag">React</span>
+                <span class="tech-tag">Tailwind CSS</span>
+                <span class="tech-tag">Vercel</span>
+              </div>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-2">
+              <a href="https://parecrispy.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Game Browser - Dino Runner -->
+        <div class="fade-up stagger-4 flex flex-col h-full">
+          <div class="polaroid" style="transform: rotate(2deg);">
+            <div class="tape"></div>
+            <img
+              src="../assets/img/4.png"
+              alt="Screenshot proyek Game Browser - Dino Runner"
+              class="w-full aspect-[3/2] object-cover"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base">Game Browser - Dino Runner</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="font-hand text-base mb-2" style="color: var(--ink-70);">Game remake dari dino chrome yang dimana terdapat banyak karakter baru dengan beberapa skill yang bisa di pakai. terdapat beberapa koin yang bisa di ambil saat bermain yang bisa digunakan untuk membeli beberapa item di shop. Game ini di buat dengan phaser js.</p>
+              <span class="text-xs font-code block mb-2 text-ink-45">peran: solo developer</span>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="tech-tag">Phaser.js</span>
+              </div>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-2">
+              <a href="https://codira-id.itch.io/dino-runner-revolution" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5: Penjaga Nusantara -->
+        <div class="fade-up stagger-5 flex flex-col h-full">
+          <div class="polaroid" style="transform: rotate(-1.5deg);">
+            <div class="tape"></div>
+            <img
+              src="../assets/img/5.png"
+              alt="Screenshot proyek Penjaga Nusantara"
+              class="w-full aspect-[3/2] object-cover"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base">Penjaga Nusantara</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <p class="font-hand text-base mb-2" style="color: var(--ink-70);">Penjaga Nusantara adalah game 2D top-down survival yang menggabungkan aksi cepat dan legenda Indonesia. Kamu akan menghadapi gelombang monster tanpa henti, mengumpulkan aura untuk naik level, memilih upgrade skill, dan berevolusi menjadi semakin kuat. 🎮 Fitur utama: ⚡ Auto attack &amp; kontrol joystick sederhana ⚡ Sistem level-up dengan pilihan skill acak ⚡ Skill aktif &amp; pasif yang bisa berevolusi ⚡ Boss battle menegangkan ⚡ Karakter legendaris Nusantara: Arjuna, Anoman, dan Gatotkaca</p>
+              <span class="text-xs font-code block mb-2 text-ink-45">peran: solo developer</span>
+              <div class="flex flex-wrap gap-1.5 mb-3">
+                <span class="tech-tag">Phaser.js</span>
+              </div>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-2">
+              <a href="https://gemini.google.com/share/5d6cbefc100a" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Live Demo ↗</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================== -->
+  <!-- 05 CERTIFICATES (Background: Pure White)                           -->
+  <!-- ================================================================== -->
+  <section id="sertifikat" class="section-border py-20 px-4 md:px-8 bg-pure-white">
+    <div class="mx-auto max-w-6xl">
+      <h2 class="font-marker text-3xl sm:text-4xl md:text-5xl uppercase mt-2 mb-4 fade-up">
+        <span class="highlight-word">Sertifikat</span> &amp; Lisensi
+      </h2>
+      <p class="font-hand text-lg mb-12 fade-up stagger-1" style="color: var(--ink-45);">
+        Bukti belajar terstruktur di bidang web, cloud, dan AI.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Sertifikat 1: Codepolitan Generatif AI -->
+        <article class="fade-up stagger-1 flex flex-col h-full">
+          <div class="polaroid cursor-pointer cert-preview-trigger" style="transform: rotate(-1.5deg);" data-cert-src="assets/img/codepolitan-sertifikat-ai/codepolitan-sertifikat-ai_page-0001.jpg" data-cert-title="Dasar dan Penggunaan Generatif AI — Codepolitan" role="button" tabindex="0" aria-label="Perbesar sertifikat Dasar dan Penggunaan Generatif AI">
+            <div class="tape"></div>
+            <img
+              src="assets/img/codepolitan-sertifikat-ai/codepolitan-sertifikat-ai_page-0001.jpg"
+              alt="Sertifikat Dasar dan Penggunaan Generatif AI dari Codepolitan"
+              class="w-full aspect-[4/3] object-cover bg-white"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base truncate">Dasar dan Penggunaan Generatif AI</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                <span class="tech-tag">Codepolitan</span>
+                <span class="tech-tag">Generatif AI</span>
+              </div>
+              <p class="font-hand text-base mb-1" style="color: var(--ink-70);">
+                AI Opportunity Fund: Asia Pasifik (AVPN, Google.org, ADB)
+              </p>
+              <span class="text-xs font-code block text-ink-45">01 Feb 2026 &middot; ID: CPRAI-CR/2026/II/0429</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sertifikat 2: Dicoding AI Praktis untuk Produktivitas -->
+        <article class="fade-up stagger-2 flex flex-col h-full">
+          <div class="polaroid cursor-pointer cert-preview-trigger" style="transform: rotate(1.5deg);" data-cert-src="assets/img/sertifikat_course_ai/sertifikat_course_ai_page-0001.jpg" data-cert-title="AI Praktis untuk Produktivitas — Dicoding" role="button" tabindex="0" aria-label="Perbesar sertifikat AI Praktis untuk Produktivitas">
+            <div class="tape"></div>
+            <img
+              src="assets/img/sertifikat_course_ai/sertifikat_course_ai_page-0001.jpg"
+              alt="Sertifikat AI Praktis untuk Produktivitas dari Dicoding"
+              class="w-full aspect-[4/3] object-cover bg-white"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base truncate">AI Praktis untuk Produktivitas</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                <span class="tech-tag">Dicoding</span>
+                <span class="tech-tag">AI</span>
+              </div>
+              <span class="text-xs font-code block mb-2 text-ink-45">15 Jul 2025 &middot; ID: 6RPNGKW98Z2M</span>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-1">
+              <a href="https://www.dicoding.com/certificates/6RPNGKW98Z2M" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Verifikasi ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sertifikat 3: Dicoding Cloud dan Gen AI di AWS -->
+        <article class="fade-up stagger-3 flex flex-col h-full">
+          <div class="polaroid cursor-pointer cert-preview-trigger" style="transform: rotate(-1deg);" data-cert-src="assets/img/sertifikat_course_could_genAI_aws/sertifikat_course_could_genAI_aws_page-0001.jpg" data-cert-title="Belajar Dasar Cloud dan Gen AI di AWS — Dicoding" role="button" tabindex="0" aria-label="Perbesar sertifikat Belajar Dasar Cloud dan Gen AI di AWS">
+            <div class="tape"></div>
+            <img
+              src="assets/img/sertifikat_course_could_genAI_aws/sertifikat_course_could_genAI_aws_page-0001.jpg"
+              alt="Sertifikat Belajar Dasar Cloud dan Gen AI di AWS dari Dicoding"
+              class="w-full aspect-[4/3] object-cover bg-white"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base truncate">Dasar Cloud dan Gen AI di AWS</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                <span class="tech-tag">Dicoding</span>
+                <span class="tech-tag">AWS &amp; Gen AI</span>
+              </div>
+              <span class="text-xs font-code block mb-2 text-ink-45">09 Jul 2025 &middot; ID: NVP7JY2LVXR0</span>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-1">
+              <a href="https://www.dicoding.com/certificates/NVP7JY2LVXR0" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Verifikasi ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sertifikat 4: Dicoding Dasar Pemrograman JavaScript -->
+        <article class="fade-up stagger-4 flex flex-col h-full">
+          <div class="polaroid cursor-pointer cert-preview-trigger" style="transform: rotate(2deg);" data-cert-src="assets/img/sertifikat_course_dasarJS/sertifikat_course_dasarJS_page-0001.jpg" data-cert-title="Belajar Dasar Pemrograman JavaScript — Dicoding" role="button" tabindex="0" aria-label="Perbesar sertifikat Belajar Dasar Pemrograman JavaScript">
+            <div class="tape"></div>
+            <img
+              src="assets/img/sertifikat_course_dasarJS/sertifikat_course_dasarJS_page-0001.jpg"
+              alt="Sertifikat Belajar Dasar Pemrograman JavaScript dari Dicoding"
+              class="w-full aspect-[4/3] object-cover bg-white"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base truncate">Dasar Pemrograman JavaScript</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                <span class="tech-tag">Dicoding</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <span class="text-xs font-code block mb-2 text-ink-45">07 Jul 2025 &middot; ID: 0LZ05O87NX65</span>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-1">
+              <a href="https://www.dicoding.com/certificates/0LZ05O87NX65" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Verifikasi ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Sertifikat 5: Dicoding Dasar Pemrograman Web -->
+        <article class="fade-up stagger-5 flex flex-col h-full">
+          <div class="polaroid cursor-pointer cert-preview-trigger" style="transform: rotate(-1deg);" data-cert-src="assets/img/sertifikat_course_dasarPemrogramanWeb/sertifikat_course_dasarPemrogramanWeb_page-0001.jpg" data-cert-title="Belajar Dasar Pemrograman Web — Dicoding" role="button" tabindex="0" aria-label="Perbesar sertifikat Belajar Dasar Pemrograman Web">
+            <div class="tape"></div>
+            <img
+              src="assets/img/sertifikat_course_dasarPemrogramanWeb/sertifikat_course_dasarPemrogramanWeb_page-0001.jpg"
+              alt="Sertifikat Belajar Dasar Pemrograman Web dari Dicoding"
+              class="w-full aspect-[4/3] object-cover bg-white"
+              loading="lazy"
+            >
+            <span class="caption" style="text-align: left;">
+              <strong class="block text-ink font-hand text-base truncate">Dasar Pemrograman Web</strong>
+            </span>
+          </div>
+          <div class="mt-4 px-1 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center gap-1.5 mb-2">
+                <span class="tech-tag">Dicoding</span>
+                <span class="tech-tag">HTML &amp; CSS</span>
+              </div>
+              <span class="text-xs font-code block mb-2 text-ink-45">10 Jul 2025 &middot; ID: 72ZDKQ1NLPYW</span>
+            </div>
+            <div class="flex gap-3 font-hand text-sm mt-auto pt-1">
+              <a href="https://www.dicoding.com/certificates/72ZDKQ1NLPYW" target="_blank" rel="noopener noreferrer" class="text-ink hover:text-highlight transition-colors font-medium underline">Verifikasi ↗</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================== -->
+  <!-- 06 TOOLS / TECH STACK (Background: Tinted Dots)                    -->
+  <!-- Tech stack uses official logos/icons ONLY instead of plain text    -->
+  <!-- ================================================================== -->
+  <section id="tools" class="section-border py-20 px-4 md:px-8 bg-pattern-tint">
+    <div class="mx-auto max-w-6xl">
+      <h2 class="font-marker text-3xl sm:text-4xl md:text-5xl uppercase mt-2 mb-4 fade-up">
+        Peralatan <span class="highlight-word">Tempur</span>ku
+      </h2>
+      <p class="font-hand text-lg mb-12 fade-up stagger-1" style="color: var(--ink-45);">Alat yang aku pakai buat ngirim proyek sampai selesai.</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Category 1: Frontend (Logos only) -->
+        <div class="sketch-card p-6 fade-up stagger-1" style="transform: rotate(-1.5deg);">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="font-marker text-lg uppercase tracking-wider">Frontend</h3>
+            <span class="text-xs font-code text-ink-45 border border-ink/20 px-2 py-0.5 rounded-full">Client Side</span>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <!-- React -->
+            <div class="tech-icon-badge" title="React" aria-label="React">
+              <img src="assets/icons/react.svg" alt="React" width="32" height="32" loading="lazy">
+            </div>
+            <!-- TypeScript -->
+            <div class="tech-icon-badge" title="TypeScript" aria-label="TypeScript">
+              <img src="assets/icons/typescript.svg" alt="TypeScript" width="32" height="32" loading="lazy">
+            </div>
+            <!-- Tailwind CSS -->
+            <div class="tech-icon-badge" title="Tailwind CSS" aria-label="Tailwind CSS">
+              <img src="assets/icons/tailwindcss.svg" alt="Tailwind CSS" width="32" height="32" loading="lazy">
+            </div>
+            <!-- HTML5 -->
+            <div class="tech-icon-badge" title="HTML5" aria-label="HTML5">
+              <img src="assets/icons/html5.svg" alt="HTML5" width="32" height="32" loading="lazy">
+            </div>
+            <!-- CSS3 -->
+            <div class="tech-icon-badge" title="CSS3" aria-label="CSS3">
+              <img src="assets/icons/css3.svg" alt="CSS3" width="32" height="32" loading="lazy">
+            </div>
+            <!-- JavaScript -->
+            <div class="tech-icon-badge" title="JavaScript" aria-label="JavaScript">
+              <img src="assets/icons/javascript.svg" alt="JavaScript" width="32" height="32" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Backend & Database (Logos only) -->
+        <div class="sketch-card p-6 fade-up stagger-2" style="transform: rotate(1deg);">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="font-marker text-lg uppercase tracking-wider">Backend &amp; DB</h3>
+            <span class="text-xs font-code text-ink-45 border border-ink/20 px-2 py-0.5 rounded-full">Server &amp; Data</span>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <!-- Node.js -->
+            <div class="tech-icon-badge" title="Node.js" aria-label="Node.js">
+              <img src="assets/icons/nodejs.svg" alt="Node.js" width="32" height="32" loading="lazy">
+            </div>
+            <!-- Supabase -->
+            <div class="tech-icon-badge" title="Supabase" aria-label="Supabase">
+              <img src="assets/icons/supabase.svg" alt="Supabase" width="32" height="32" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: Tools & Deploy (Logos only) -->
+        <div class="sketch-card p-6 fade-up stagger-3" style="transform: rotate(-0.5deg);">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="font-marker text-lg uppercase tracking-wider">Tools &amp; Deploy</h3>
+            <span class="text-xs font-code text-ink-45 border border-ink/20 px-2 py-0.5 rounded-full">DevOps &amp; Design</span>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <!-- Git -->
+            <div class="tech-icon-badge" title="Git" aria-label="Git">
+              <img src="assets/icons/git.svg" alt="Git" width="32" height="32" loading="lazy">
+            </div>
+            <!-- GitHub -->
+            <div class="tech-icon-badge" title="GitHub" aria-label="GitHub">
+              <img src="assets/icons/github.svg" alt="GitHub" width="32" height="32" loading="lazy">
+            </div>
+            <!-- Vercel -->
+            <div class="tech-icon-badge" title="Vercel" aria-label="Vercel">
+              <img src="assets/icons/vercel.svg" alt="Vercel" width="32" height="32" loading="lazy">
+            </div>
+            <!-- Netlify -->
+            <div class="tech-icon-badge" title="Netlify" aria-label="Netlify">
+              <img src="assets/icons/netlify.svg" alt="Netlify" width="32" height="32" loading="lazy">
+            </div>
+            <!-- VS Code -->
+            <div class="tech-icon-badge" title="VS Code" aria-label="VS Code">
+              <img src="assets/icons/vscode.svg" alt="VS Code" width="32" height="32" loading="lazy">
+            </div>
+            <!-- Figma -->
+            <div class="tech-icon-badge" title="Figma" aria-label="Figma">
+              <img src="assets/icons/figma.svg" alt="Figma" width="32" height="32" loading="lazy">
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================== -->
+  <!-- 07 CTA (Background: Pure White)                                    -->
+  <!-- ================================================================== -->
+  <section id="kontak" class="section-border py-20 px-4 md:px-8 bg-pure-white">
+    <div class="mx-auto max-w-2xl text-center relative">
+      <div class="sketch-card p-8 md:p-12 fade-up relative" style="transform: rotate(-0.5deg);">
+        <h2 class="font-marker text-3xl sm:text-4xl md:text-5xl uppercase mb-4">
+          Punya ide?<br>Yuk ngobrol dulu.
+        </h2>
+        <p class="font-hand text-xl mb-8" style="color: var(--ink-70);">
+          Konsultasi awal gratis. Nggak ada bug... eh, mungkin sedikit. 🐛
+        </p>
+        <a
+          href="https://wa.me/6285889017586"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary text-base"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+          Chat via WhatsApp
+        </a>
+
+        <!-- Scribble Star (Blue) -->
+        <div class="scribble-star" style="top: -18px; right: -18px; transform: rotate(12deg);">
+          <svg viewBox="0 0 50 50" aria-hidden="true">
+            <polygon points="25,2 31,18 49,18 35,29 39,46 25,36 11,46 15,29 1,18 19,18"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================== -->
+  <!-- 08 FOOTER (Background: Tinted Dots)                                -->
+  <!-- ================================================================== -->
+  <footer class="section-border pb-8 pt-10 px-4 md:px-8 bg-pattern-tint">
+    <!-- Wavy Line -->
+    <div class="wavy-line mx-auto max-w-6xl mb-8">
+      <svg viewBox="0 0 1200 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,10 Q30,2 60,10 T120,10 T180,10 T240,10 T300,10 T360,10 T420,10 T480,10 T540,10 T600,10 T660,10 T720,10 T780,10 T840,10 T900,10 T960,10 T1020,10 T1080,10 T1140,10 T1200,10"
+          fill="none"
+          stroke="var(--ink)"
+          stroke-width="1.5"
+          stroke-linecap="round"
+        />
+      </svg>
+    </div>
+
+    <div class="mx-auto max-w-6xl flex flex-col md:flex-row items-center justify-between gap-4">
+      <!-- Logo CodiRa -->
+      <a href="#beranda" class="flex items-center gap-2.5 text-ink no-underline group" aria-label="CodiRa — Kembali ke atas">
+        <span class="text-xl font-black tracking-tight font-brand">
+          <span class="text-ink">Codi</span><span class="text-highlight">Ra.</span>
+        </span>
+      </a>
+
+      <!-- Caption -->
+      <p class="font-hand text-base text-center" style="color: var(--ink-45);">
+        Dibuat dengan ❤️ dan kebanyakan kopi
+      </p>
+
+      <!-- Social Icons -->
+      <div class="flex items-center gap-3">
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@CodiRa-z9h" class="social-icon" aria-label="YouTube CodiRa" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/>
+            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+          </svg>
+        </a>
+        <!-- GitHub -->
+        <a href="https://github.com/CodiRa-id" class="social-icon" aria-label="GitHub CodiRa" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+        <!-- WhatsApp -->
+        <a href="https://wa.me/6285889017586" class="social-icon" aria-label="WhatsApp CodiRa" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Dynamic Copyright Year -->
+    <p class="text-center mt-6 font-code text-xs" style="color: var(--ink-45);">
+      &copy; <span id="current-year">2026</span> CodiRa. Semua hak dilindungi.
+    </p>
+  </footer>
+
+
+  <!-- Certificate Lightbox Modal -->
+  <div id="cert-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/80" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
+    <div class="sketch-card max-w-4xl w-full p-4 md:p-6 relative bg-pure-white" style="transform: rotate(0deg);">
+      <div class="flex items-center justify-between gap-4 mb-3">
+        <h3 id="cert-modal-title" class="font-hand text-lg md:text-xl font-bold text-ink truncate"></h3>
+        <button id="cert-modal-close" type="button" class="btn-secondary text-xs px-3 py-1.5" aria-label="Tutup pratinjau sertifikat">Tutup</button>
+      </div>
+      <div id="cert-modal-body" class="border-2 border-ink bg-white overflow-hidden"></div>
+    </div>
+  </div>
+
+
+  <!-- ================================================================== -->
+  <!-- JAVASCRIPT                                                         -->
+  <!-- ================================================================== -->
+  <script>
+    (function() {
+      'use strict';
+
+      // Dynamic Copyright Year
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* ── Hamburger Menu ── */
+      const hamburger = document.getElementById('hamburger');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const bar1 = document.getElementById('bar1');
+      const bar2 = document.getElementById('bar2');
+      const bar3 = document.getElementById('bar3');
+      let menuOpen = false;
+
+      function toggleMenu(forceState) {
+        menuOpen = typeof forceState === 'boolean' ? forceState : !menuOpen;
+        hamburger.setAttribute('aria-expanded', menuOpen);
+
+        if (menuOpen) {
+          mobileMenu.classList.remove('closed');
+          bar1.style.transform = 'rotate(45deg) translate(4px, 4px)';
+          bar2.style.opacity = '0';
+          bar3.style.transform = 'rotate(-45deg) translate(4px, -4px)';
+        } else {
+          mobileMenu.classList.add('closed');
+          bar1.style.transform = '';
+          bar2.style.opacity = '';
+          bar3.style.transform = '';
+        }
+      }
+
+      hamburger.addEventListener('click', function(e) {
+        e.stopPropagation();
+        toggleMenu();
+      });
+
+      /* Close menu on link click */
+      document.querySelectorAll('.mobile-link').forEach(function(link) {
+        link.addEventListener('click', function() {
+          toggleMenu(false);
+        });
+      });
+
+      /* Close menu on clicking outside */
+      document.addEventListener('click', function(e) {
+        if (menuOpen && !mobileMenu.contains(e.target) && !hamburger.contains(e.target)) {
+          toggleMenu(false);
+        }
+      });
+
+
+      /* ── Hero Word-by-Word Reveal ── */
+      if (!prefersReducedMotion) {
+        const heroWords = document.querySelectorAll('.hero-word');
+        const heroSub = document.querySelector('.hero-sub');
+        const heroButtons = document.querySelector('.hero-buttons');
+        const heroPolaroid = document.querySelector('.polaroid-drop');
+
+        heroWords.forEach(function(word, i) {
+          setTimeout(function() {
+            word.classList.add('visible');
+            /* Trigger highlight swipe on the highlighted word */
+            if (word.classList.contains('highlight-word')) {
+              setTimeout(function() {
+                word.classList.add('revealed');
+              }, 200);
+            }
+          }, 300 + i * 120);
+        });
+
+        /* Subtext delay */
+        setTimeout(function() {
+          if (heroSub) heroSub.classList.add('visible');
+        }, 300 + heroWords.length * 120 + 300);
+
+        /* Buttons delay */
+        setTimeout(function() {
+          if (heroButtons) heroButtons.classList.add('visible');
+        }, 300 + heroWords.length * 120 + 600);
+
+        /* Polaroid drops in */
+        setTimeout(function() {
+          if (heroPolaroid) heroPolaroid.classList.add('visible');
+        }, 400);
+      } else {
+        document.querySelectorAll('.highlight-word').forEach(function(el) {
+          el.classList.add('revealed');
+        });
+      }
+
+
+      /* ── IntersectionObserver: Fade-Up + Highlight ── */
+      if (!prefersReducedMotion) {
+        const fadeObserver = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              fadeObserver.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.15,
+          rootMargin: '0px 0px -50px 0px'
+        });
+
+        document.querySelectorAll('.fade-up').forEach(function(el) {
+          fadeObserver.observe(el);
+        });
+
+        /* Highlight words in sections */
+        const highlightObserver = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              const highlights = entry.target.querySelectorAll('.highlight-word:not(.revealed)');
+              highlights.forEach(function(hw, i) {
+                setTimeout(function() {
+                  hw.classList.add('revealed');
+                }, i * 200 + 300);
+              });
+              highlightObserver.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.2
+        });
+
+        document.querySelectorAll('section:not(#beranda)').forEach(function(section) {
+          highlightObserver.observe(section);
+        });
+      }
+
+
+      /* ── Navbar Scrolled State ── */
+      const navbar = document.getElementById('navbar');
+
+      window.addEventListener('scroll', function() {
+        if (window.scrollY > 40) {
+          navbar.classList.add('scrolled');
+        } else {
+          navbar.classList.remove('scrolled');
+        }
+      }, { passive: true });
+
+      /* ── Certificate Lightbox ── */
+      const certModal = document.getElementById('cert-modal');
+      const certModalBody = document.getElementById('cert-modal-body');
+      const certModalTitle = document.getElementById('cert-modal-title');
+      const certModalClose = document.getElementById('cert-modal-close');
+      let lastFocusedCert = null;
+
+      function openCertModal(trigger) {
+        if (!certModal || !certModalBody || !certModalTitle) return;
+        lastFocusedCert = trigger;
+        const src = trigger.getAttribute('data-cert-src') || '';
+        const title = trigger.getAttribute('data-cert-title') || 'Pratinjau sertifikat';
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = title;
+        img.className = 'w-full h-auto max-h-[75vh] object-contain mx-auto';
+        certModalBody.replaceChildren(img);
+        certModalTitle.textContent = title;
+        certModal.classList.remove('hidden');
+        certModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+        if (certModalClose) certModalClose.focus();
+      }
+
+      function closeCertModal() {
+        if (!certModal) return;
+        certModal.classList.add('hidden');
+        certModal.classList.remove('flex');
+        if (certModalBody) certModalBody.replaceChildren();
+        document.body.style.overflow = '';
+        if (lastFocusedCert) lastFocusedCert.focus();
+      }
+
+      document.querySelectorAll('.cert-preview-trigger').forEach(function(trigger) {
+        trigger.addEventListener('click', function() {
+          openCertModal(trigger);
+        });
+        trigger.addEventListener('keydown', function(e) {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            openCertModal(trigger);
+          }
+        });
+      });
+
+      if (certModalClose) {
+        certModalClose.addEventListener('click', closeCertModal);
+      }
+      if (certModal) {
+        certModal.addEventListener('click', function(e) {
+          if (e.target === certModal) closeCertModal();
+        });
+      }
+      document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && certModal && !certModal.classList.contains('hidden')) {
+          closeCertModal();
+        }
+      });
+
+    })();
+  </script>
+</body>
+</html>
